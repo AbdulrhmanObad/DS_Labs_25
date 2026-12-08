@@ -54,7 +54,6 @@ public class Arrayss {
         }
         return -1;
     }
-
     public int BinarySearch(int[] arr,int findex, int lindex, int svalue){
         while (findex <= lindex){
             int mid = (findex+lindex)/2;
